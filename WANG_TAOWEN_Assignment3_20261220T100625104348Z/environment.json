@@ -1,0 +1,19 @@
+{
+  "run_utc": "20261220T100625104348Z",
+  "python": "3.13.18",
+  "seed": 7009,
+  "device": "Tesla T4",
+  "cuda": "13.0",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.10.0",
+    "scikit-learn": "1.6.1",
+    "kagglehub": "1.0.3"
+  },
+  "dataset": "paultimothymooney/chest-xray-pneumonia",
+  "source": "/kaggle/input/chest-xray-pneumonia/chest_xray"
+}

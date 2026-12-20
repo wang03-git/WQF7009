@@ -1,0 +1,22 @@
+{
+  "winner": "ResNet18",
+  "weights": {
+    "VGG16": "VGG16_Weights.IMAGENET1K_V1",
+    "ResNet18": "ResNet18_Weights.IMAGENET1K_V1",
+    "DenseNet121": "DenseNet121_Weights.IMAGENET1K_V1"
+  },
+  "layer": "layer4",
+  "threshold": 0.5,
+  "size": 224,
+  "batch": 32,
+  "epochs": 20,
+  "pos_weight": 0.4063432812690735,
+  "masks": 2048,
+  "grid": 7,
+  "keep": 0.5,
+  "seeds": [
+    7009,
+    7010
+  ],
+  "baseline": "image mean"
+}
