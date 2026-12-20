@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+results/
+chest_xray/
+*.zip
+*.pt
+*.pth
